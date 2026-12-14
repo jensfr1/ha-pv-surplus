@@ -14,7 +14,7 @@
 #   {%- endfor %}
 #
 # Die Ansicht "Laden" braucht nur Standard-Karten. "Regeln" nutzt
-# mushroom, mini-graph-card und slider-entity-row aus HACS.
+# mushroom, mini-graph-card und slider-entity-row aus dem Marketplace.
 
 views:
 

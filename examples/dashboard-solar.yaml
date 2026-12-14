@@ -1,6 +1,6 @@
 # Solar - beide Anlagen, jeder String einzeln
 #
-# Diese Fassung nutzt HACS-Karten fuer die Darstellung:
+# Diese Fassung nutzt Marketplace-Karten fuer die Darstellung:
 #   mushroom, mini-graph-card, multiple-entity-row, lumina-energy-card
 # Fehlt eine davon, bleibt die betroffene Karte leer - dann entweder
 # nachinstallieren oder die Karte loeschen.

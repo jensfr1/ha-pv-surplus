@@ -63,10 +63,12 @@ Tast-Betrieb etwas bringt und wann er nur Unruhe stiftet.
 
 ## Installation
 
-[![Über HACS hinzufügen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=jensfr1&repository=ha-pv-surplus&category=integration)
+[![Im Marketplace öffnen](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=jensfr1&repository=ha-pv-surplus&category=integration)
 
-In HACS unter *Benutzerdefinierte Repositories* dieses Repository als Integration
-hinzufügen, installieren, Home Assistant neu starten. Danach unter
+Ohne den Knopf: *Einstellungen → Marketplace → Add from link* (oben rechts),
+`jensfr1/ha-pv-surplus` als Integration hinzufügen, installieren, Home Assistant
+neu starten. Vor Home Assistant 2026.11 geht das über HACS unter
+*Benutzerdefinierte Repositories*. Danach unter
 *Einstellungen → Geräte & Dienste → Integration hinzufügen* nach „PV-Überschussladen"
 suchen.
 
@@ -161,7 +163,7 @@ Einfügen über *Dashboard → Stift → Drei-Punkte-Menü →
 Raw-Konfigurationseditor*. Die Entitäts-IDs darin nehmen an, dass dein Gerät
 „PV-Überschussladen" heißt — heißt es anders, einmal Suchen und Ersetzen.
 
-**Voraussetzungen aus HACS:** `mushroom`, `mini-graph-card`,
+**Voraussetzungen aus dem Marketplace:** `mushroom`, `mini-graph-card`,
 `multiple-entity-row`, `slider-entity-row`, dazu wahlweise
 `power-flow-card-plus` oder `lumina-energy-card`. Fehlt eine davon, bleibt
 nur die betroffene Karte leer — der Rest funktioniert.
